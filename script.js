@@ -55,15 +55,16 @@
 */
 const messages = [
     "Really!? ",
-    "You fattie!",
-    "Why are you like this?",
+    "wow",
+    "Mir will cry",
     "You are mean!",
-    "Last chance Ginu -.- ",
-    "Ju wanting to fight????? ",
-    "Sephora shopping spree? 👀 ",
-    "Dovetail?",
-    "C'mon I'll admit you are more jacked and athletic than me ",
-    "Ok you win I'll watch love island with u 😔",
+    "Meet me outside  ",
+    "BRUH????? ",
+    "We gonna have to fight 👀 ",
+    "Cash me outside how bout dat?",
+    "Why you lying?",
+    "You always gonna be my B... ",
+    "See you tonight, its going to be awkward -.-",
 ];
 
 let messageIndex = 0;
@@ -80,3 +81,4 @@ function handleNoClick() {
 function handleYesClick() {
     window.location.href = "yes_page.html";
 }
+
